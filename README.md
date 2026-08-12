@@ -235,8 +235,8 @@ ecommerce-sales-powerbi-dashboard/
 │   ecommerce-dashboard.png
 │
 └── data -
-    dataset 1- details.xlsx
-    dataset 2 - orders.xlsx
+    dataset 1- details.csv
+    dataset 2 - orders.csv
 ```
 
 > If the original dataset contains sensitive or restricted information, it should not be uploaded to the public repository.
