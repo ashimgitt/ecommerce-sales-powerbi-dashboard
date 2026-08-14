@@ -8,7 +8,8 @@ The dashboard transforms raw e-commerce data into meaningful business insights t
 
 ## Dashboard Preview
 
-<img width="1322" height="723" alt="ecommerce-dashboard" src="https://github.com/user-attachments/assets/93fc292a-f313-4d94-8cf3-5e54ba4c557b" />
+<img width="1320" height="742" alt="ecommerce-dashboard_snap" src="https://github.com/user-attachments/assets/41c888e2-e3a6-4d5a-985a-482e793dc989" />
+
 
 ---
 
